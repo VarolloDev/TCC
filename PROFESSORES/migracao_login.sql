@@ -9,6 +9,8 @@
 
 USE `lumi_professor`;
 
+SET NAMES utf8mb4;
+
 -- 1. Contas antigas com id = 0 recebem o próximo id livre (e suas referências).
 SET @novo_id := (
     SELECT COALESCE(MAX(`id`), 0) + 1

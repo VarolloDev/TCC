@@ -11,6 +11,21 @@ SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
 START TRANSACTION;
 SET time_zone = "+00:00";
 
+-- Este dump recria as tabelas do zero (restauração do banco de demonstração).
+-- O DROP abaixo evita importações parciais quando as tabelas já existem,
+-- que era a causa da tabela `turmas` desaparecer após um erro de importação.
+SET FOREIGN_KEY_CHECKS = 0;
+DROP TABLE IF EXISTS `aluno_turma`;
+DROP TABLE IF EXISTS `desempenho`;
+DROP TABLE IF EXISTS `licoes`;
+DROP TABLE IF EXISTS `notificacoes`;
+DROP TABLE IF EXISTS `progresso`;
+DROP TABLE IF EXISTS `provas`;
+DROP TABLE IF EXISTS `turmas`;
+DROP TABLE IF EXISTS `alunos`;
+DROP TABLE IF EXISTS `professores`;
+SET FOREIGN_KEY_CHECKS = 1;
+
 
 /*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
 /*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;
@@ -183,8 +198,7 @@ CREATE TABLE IF NOT EXISTS `provas` (
   `percentual` decimal(5,2) DEFAULT 0.00,
   `data_realizacao` timestamp NOT NULL DEFAULT current_timestamp(),
   PRIMARY KEY (`id`),
-  KEY `provas_aluno_id` (`aluno_id`),
-  CONSTRAINT `provas_aluno_fk` FOREIGN KEY (`aluno_id`) REFERENCES `alunos` (`id`) ON DELETE CASCADE
+  KEY `provas_aluno_id` (`aluno_id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 -- --------------------------------------------------------
@@ -355,6 +369,12 @@ ALTER TABLE `notificacoes`
 --
 ALTER TABLE `progresso`
   ADD CONSTRAINT `progresso_ibfk_1` FOREIGN KEY (`aluno_id`) REFERENCES `alunos` (`id`) ON DELETE CASCADE;
+
+--
+-- Restrições para tabelas `provas`
+--
+ALTER TABLE `provas`
+  ADD CONSTRAINT `provas_aluno_fk` FOREIGN KEY (`aluno_id`) REFERENCES `alunos` (`id`) ON DELETE CASCADE;
 
 --
 -- Restrições para tabelas `turmas`

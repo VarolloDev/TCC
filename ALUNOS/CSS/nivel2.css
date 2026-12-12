@@ -420,7 +420,20 @@ img {
     gap: 15px;
 }
 
-.card-amarelo-f3 {
+/* Variantes por letra: todas as atividades usam a mesma aparência da F. */
+.card-amarelo-f3,
+.card-amarelo-g3,
+.card-amarelo-h3,
+.card-amarelo-j3,
+.card-amarelo-k3,
+.card-amarelo-l3,
+.card-amarelo-m3,
+.card-amarelo-n3,
+.card-amarelo-p3,
+.card-amarelo-q3,
+.card-amarelo-r3,
+.card-amarelo-s3,
+.card-amarelo-t3 {
     width: clamp(100px, 15vw, 140px);
     aspect-ratio: 1;
     background-color: var(--cor-amarelo);
@@ -432,13 +445,37 @@ img {
     box-shadow: var(--sombra-lg);
 }
 
-.card-amarelo-f3 span {
+.card-amarelo-f3 span,
+.card-amarelo-g3 span,
+.card-amarelo-h3 span,
+.card-amarelo-j3 span,
+.card-amarelo-k3 span,
+.card-amarelo-l3 span,
+.card-amarelo-m3 span,
+.card-amarelo-n3 span,
+.card-amarelo-p3 span,
+.card-amarelo-q3 span,
+.card-amarelo-r3 span,
+.card-amarelo-s3 span,
+.card-amarelo-t3 span {
     font-size: clamp(34px, 5vw, 48px);
     font-weight: var(--peso-forte);
     color: var(--cor-contorno);
 }
 
-.btn-som-f3 {
+.btn-som-f3,
+.btn-som-g3,
+.btn-som-h3,
+.btn-som-j3,
+.btn-som-k3,
+.btn-som-l3,
+.btn-som-m3,
+.btn-som-n3,
+.btn-som-p3,
+.btn-som-q3,
+.btn-som-r3,
+.btn-som-s3,
+.btn-som-t3 {
     width: 52px;
     height: 52px;
     background-color: var(--cor-branco);
@@ -452,12 +489,36 @@ img {
     transition: transform 0.1s, box-shadow 0.1s;
 }
 
-.btn-som-f3:active {
+.btn-som-f3:active,
+.btn-som-g3:active,
+.btn-som-h3:active,
+.btn-som-j3:active,
+.btn-som-k3:active,
+.btn-som-l3:active,
+.btn-som-m3:active,
+.btn-som-n3:active,
+.btn-som-p3:active,
+.btn-som-q3:active,
+.btn-som-r3:active,
+.btn-som-s3:active,
+.btn-som-t3:active {
     transform: translateY(2px);
     box-shadow: 0 1px 0 var(--cor-contorno);
 }
 
-.btn-avancar-f3 {
+.btn-avancar-f3,
+.btn-avancar-g3,
+.btn-avancar-h3,
+.btn-avancar-j3,
+.btn-avancar-k3,
+.btn-avancar-l3,
+.btn-avancar-m3,
+.btn-avancar-n3,
+.btn-avancar-p3,
+.btn-avancar-q3,
+.btn-avancar-r3,
+.btn-avancar-s3,
+.btn-avancar-t3 {
     width: 100%;
     max-width: 780px;
     min-height: 50px;
@@ -475,7 +536,19 @@ img {
 
 /* Hover só em dispositivos com mouse (evita "hover preso" no toque) */
 @media (hover: hover) {
-    .btn-avancar-f3:hover {
+    .btn-avancar-f3:hover,
+    .btn-avancar-g3:hover,
+    .btn-avancar-h3:hover,
+    .btn-avancar-j3:hover,
+    .btn-avancar-k3:hover,
+    .btn-avancar-l3:hover,
+    .btn-avancar-m3:hover,
+    .btn-avancar-n3:hover,
+    .btn-avancar-p3:hover,
+    .btn-avancar-q3:hover,
+    .btn-avancar-r3:hover,
+    .btn-avancar-s3:hover,
+    .btn-avancar-t3:hover {
         background-color: var(--cor-contorno);
         color: var(--cor-branco);
     }
@@ -506,7 +579,27 @@ img {
     z-index: 1;
 }
 
-.box-letra-b-e2, .box-letra-c-e2, .box-letra-d-e2 {
+.box-letra-b-e2,
+.box-letra-c-e2,
+.box-letra-d-e2,
+.box-letra-f-e2,
+.box-letra-g-e2,
+.box-letra-h-e2,
+.box-letra-j-e2,
+.box-letra-k-e2,
+.box-letra-l-e2,
+.box-letra-m-e2,
+.box-letra-n-e2,
+.box-letra-p-e2,
+.box-letra-q-e2,
+.box-letra-r-e2,
+.box-letra-s-e2,
+.box-letra-t-e2,
+.box-letra-v-e2,
+.box-letra-w-e2,
+.box-letra-x-e2,
+.box-letra-y-e2,
+.box-letra-z-e2 {
     position: absolute;
     left: var(--e2-x-letra);
     display: flex;
@@ -515,7 +608,27 @@ img {
     z-index: 2;
 }
 
-.circulo-letra-b, .circulo-letra-c, .circulo-letra-d {
+.circulo-letra-b,
+.circulo-letra-c,
+.circulo-letra-d,
+.circulo-letra-f,
+.circulo-letra-g,
+.circulo-letra-h,
+.circulo-letra-j,
+.circulo-letra-k,
+.circulo-letra-l,
+.circulo-letra-m,
+.circulo-letra-n,
+.circulo-letra-p,
+.circulo-letra-q,
+.circulo-letra-r,
+.circulo-letra-s,
+.circulo-letra-t,
+.circulo-letra-v,
+.circulo-letra-w,
+.circulo-letra-x,
+.circulo-letra-y,
+.circulo-letra-z {
     width: 80px;
     height: 80px;
     border: 3px solid var(--cor-contorno);
@@ -530,7 +643,19 @@ img {
     box-shadow: var(--sombra-md);
 }
 
-.coluna-vogais-f2 {
+.coluna-vogais-f2,
+.coluna-vogais-g2,
+.coluna-vogais-h2,
+.coluna-vogais-j2,
+.coluna-vogais-k2,
+.coluna-vogais-l2,
+.coluna-vogais-m2,
+.coluna-vogais-n2,
+.coluna-vogais-p2,
+.coluna-vogais-q2,
+.coluna-vogais-r2,
+.coluna-vogais-s2,
+.coluna-vogais-t2 {
     position: absolute;
     left: var(--e2-x-vogais);
     display: flex;
@@ -801,15 +926,15 @@ img {
    ========================================================================== */
 
 /* Foco visível para quem navega por teclado */
-:where(.btn-voltar, .btn-som-f3, .btn-avancar-f3, .silaba-opcao, .card-img-e4):focus-visible {
+:where(.btn-voltar, [class*="btn-som-"], [class*="btn-avancar-"], .silaba-opcao, .card-img-e4):focus-visible {
     outline: 4px solid var(--cor-foco);
     outline-offset: 3px;
 }
 
 /* Sem destaque cinza ao tocar em telas touch */
 .btn-voltar,
-.btn-som-f3,
-.btn-avancar-f3,
+[class*="btn-som-"],
+[class*="btn-avancar-"],
 .silaba-opcao,
 .card-img-e4 {
     -webkit-tap-highlight-color: transparent;

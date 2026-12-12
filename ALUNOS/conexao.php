@@ -11,4 +11,9 @@ try {
 } catch (PDOException $e) {
     die("Erro ao conectar com o banco de dados: " . $e->getMessage());
 }
+
+// Corrige automaticamente bancos criados/importados de forma parcial
+// (tabelas ausentes, sem PRIMARY KEY ou sem AUTO_INCREMENT).
+require_once __DIR__ . '/../PROFESSORES/php/esquema.php';
+lumi_garantir_esquema_pdo($pdo);
 ?>
